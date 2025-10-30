@@ -1,0 +1,29 @@
+<div class="container h-full w-full flex justify-center">
+  <div class="wrapper h-full flex flex-col justify-center">
+    <div>
+      <h2 class="font-bold font-primary text-2xl mb-2">Enter Your Username</h2>
+      <p class="mb-4">Please, kindly enter your username</p>
+    </div>
+    <form [formGroup]="form">
+      <div>
+        <label for="username" class="mb-1">Username</label>
+        <app-custom-input
+          type="text"
+          placeholder="Enter username"
+          extraStyles="!rounded-lg"
+          name="username"
+          [control]="getControl('username')"
+        ></app-custom-input>
+      </div>
+      <div>
+      <app-custom-button
+        btnText="Submit"
+        type="submit"
+        [disabled]="!form.valid || submitting"
+        [loading]="submitting"
+        extraStyles="mt-8 rounded-lg"
+      ></app-custom-button>
+      </div>
+    </form>
+  </div>
+</div>

@@ -1,0 +1,26 @@
+
+<svg width="120" height="121" viewBox="0 0 120 121" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+    <g clip-path="url(#clip0_4210_198730)">
+    <rect y="0.5" width="120" height="120" rx="60" fill="inherit" fill-opacity="0.22"/>
+    <g filter="url(#filter0_d_4210_198730)">
+    <path d="M100.835 69.2882C100.123 72.4643 99.1731 75.3964 97.9866 78.3281C97.7493 79.0611 97.5122 79.5492 97.0375 80.2821C93.0032 88.3443 86.5958 94.9408 78.7644 98.8498C77.8151 99.3384 76.8656 99.827 76.1537 100.071C68.5596 103.247 60.0165 104.469 51.4731 102.514C28.9282 97.6282 14.4517 74.9069 19.198 51.6976C23.9443 28.4883 46.0148 13.5865 68.5597 18.4727C76.6284 20.1828 83.7477 24.3356 89.6805 30.199C99.4105 40.4599 103.683 55.1184 100.835 69.2882Z" fill="inherit"/>
+    </g>
+    <rect width="42" height="42" transform="translate(39 39.5)" fill="inherit"/>
+    <path opacity="0.4" d="M60 78C69.665 78 77.5 70.165 77.5 60.5C77.5 50.835 69.665 43 60 43C50.335 43 42.5 50.835 42.5 60.5C42.5 70.165 50.335 78 60 78Z" fill="white"/>
+    <path d="M57.9573 65.8954C57.6213 65.8954 57.2853 65.7676 57.0298 65.5103L52.9471 61.4277C52.4343 60.9149 52.4343 60.0836 52.9471 59.5708C53.4598 59.0581 54.2911 59.0581 54.8038 59.5708L57.9591 62.7261L65.1971 55.4881C65.7098 54.9753 66.5411 54.9753 67.0538 55.4881C67.5666 56.0008 67.5666 56.8321 67.0538 57.3449L58.8866 65.5121C58.6293 65.7676 58.2933 65.8954 57.9573 65.8954Z" fill="white"/>
+    </g>
+    <defs>
+    <filter id="filter0_d_4210_198730" x="-1.41018" y="10.1548" width="122.82" height="125.325" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+    <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+    <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+    <feOffset dy="12.3169"/>
+    <feGaussianBlur stdDeviation="9.85353"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 0.498039 0 0 0 0 0.713726 0 0 0 0 0.105882 0 0 0 0.22 0"/>
+    <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_4210_198730"/>
+    <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_4210_198730" result="shape"/>
+    </filter>
+    <clipPath id="clip0_4210_198730">
+    <rect y="0.5" width="120" height="120" rx="60" fill="white"/>
+    </clipPath>
+    </defs>
+</svg>    

@@ -1,0 +1,30 @@
+<!-- Input of type text -->
+<ng-container *ngIf="type === 'text'" >
+<input
+  [type]="type"
+  class="input {{ extraStyles }}"
+  [name]="name"
+  [class.hasError]="control && control.invalid && control.touched"
+  [placeholder]="placeholder"
+  [formControl]="control"
+  (input)="onInput($event)"
+/>
+</ng-container>
+
+<!-- Input of type password -->
+ <ng-container *ngIf="type === 'password'">
+  <div class="relative">
+<input
+  [type]="showPassword ? 'text' : 'password'"
+  class="input {{ extraStyles }}"
+  [name]="name"
+  [class.hasError]="control && control.invalid && control.touched"
+  [placeholder]="placeholder"
+  [formControl]="control"
+  (input)="onInput($event)"
+/>
+<mat-icon matSuffix class=" cursor-pointer absolute top-1/3 right-5" (click)="showPassword = !showPassword" >{{showPassword ? 'visibility' : 'visibility_off'}}</mat-icon>
+</div>
+</ng-container>
+
+

@@ -1,0 +1,68 @@
+<section class="app-nav">
+  <div class="flex items-center mt-6 mb-4">
+    <img src="img/onboarding-img-1.png" alt="" />
+    <h3
+      class="text-center font-primary text-[#160079] fw-bold text-[24px] ml-4"
+    >
+      WireMoney
+    </h3>
+  </div>
+  <hr class="mt-6 mb-4" />
+  <mat-nav-list>
+    <mat-list-item
+      [routerLink]="item.enabled ? item.route : null"
+      routerLinkActive="list-item-active"
+      [routerLinkActiveOptions]="{ exact: false }"
+      *ngFor="let item of menuItems"
+      [ngClass]="{ 
+        disabled: item.enabled == undefined || !item.enabled,
+        hide: !item.show
+       }"
+      class="relative mb-2 transition-all duration-500"
+      (mouseenter)="onHover(item.route, true)"
+      (mouseleave)="onHover(item.route, false)"
+    >
+      <a class="menu-item-link">
+        <div class="menu-item">
+          <mat-icon
+            mat-list-icon
+            class="menu-icon"
+            [svgIcon]="currentIcon[item.route]"
+            ></mat-icon>
+          <span class="menu-label">{{ item.name }}</span>
+        </div>
+      </a>
+      <span *ngIf="!item.enabled" class="soon-badge">soon</span>
+    </mat-list-item>
+
+        <hr class="mt-6 mb-4" />
+    <div class="mt-8 mb-6 flex items-center justify-between px-4">
+      <div class="flex items-center gap-4">
+        <div class="avatar">
+          <ngx-avatars
+            [name]="userFullName"
+            size="40"
+            [round]="true"
+            bgColor="#160079"
+            fgColor="#FEF3F2"
+          >
+          </ngx-avatars>
+        </div>
+        <div>
+          <p class="font-semibold text-sm text-dark truncate max-w-28">
+            {{ userFullName }}
+          </p>
+          <p class="text-xs text-[#D4D4D4] text-start"></p>
+        </div>
+      </div>
+
+      <button mat-icon-button (click)="logout()">
+        <mat-icon
+          mat-list-icon
+          class="logout-icon"
+          svgIcon="logout"
+        ></mat-icon>
+      </button>
+    </div>
+  </mat-nav-list>
+</section>

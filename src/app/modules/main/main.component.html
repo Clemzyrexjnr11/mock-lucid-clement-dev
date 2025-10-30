@@ -1,0 +1,20 @@
+<div class="w-screen animated fadeIn">
+  <mat-sidenav-container>
+    <mat-sidenav
+      #sidenav="matSidenav"
+      class="!fixed m-0 mr-4 w-[250px] !bg-white text-white py-0 px-4 text-center"
+    >
+      <app-navigation></app-navigation>
+    </mat-sidenav>
+    <mat-sidenav-content>
+      <app-header
+       [mode]="sidenav.mode"
+       [opened]="sidenav.opened"
+       (toggleSidenav)="onToggleSideNav()"
+      ></app-header>
+      <div class="content">
+        <router-outlet></router-outlet>
+      </div>
+    </mat-sidenav-content>
+  </mat-sidenav-container>
+</div>

@@ -1,0 +1,20 @@
+<div
+  class="min-h-[240px] h-full flex flex-col justify-center items-center w-full"
+>
+  <ng-container *ngIf="obj">
+    <img
+      [src]="obj.iconUrl"
+      alt=""
+      class="w-[101px] h-[101px] block mb-6 object-contain"
+    />
+  </ng-container>
+  <h6 class="mb-2 text-base font-medium text-dark">
+    {{ obj.title | titlecase }}
+  </h6>
+
+  <p
+    class="font-primary max-w-[300px] text-center text-grey text-[13px] text-tertiary"
+  >
+    {{ obj.subtitle}}
+  </p>
+</div>

@@ -1,0 +1,50 @@
+<div class="auth_wrapper">
+  <div class="max-w-[1400px] mx-auto w-[90%] mt-16 fadeIn">
+    <h3 class="text-center text-2xl font-ubuntu font-[500] tracking-tight">
+      Log in to your wireMoney <br />
+      account
+    </h3>
+
+    <form [formGroup]="loginForm" class="max-w-[400px] mx-auto mt-8" (ngSubmit)="onSubmitForm()">
+        <div class="mb-4">
+            <label for="username" class="mb-2">Username</label>
+            <app-custom-input
+            name="username"
+            type="text"
+            placeholder="Enter your username"
+            [control]="getControl('username')"
+            ></app-custom-input>
+            <p *ngIf=" loginForm.controls['username'].touched && loginForm.controls['username']?.hasError('required')" class="text-danger mt-1">Username is required</p>
+
+            <p *ngIf="  loginForm.controls['username'].touched &&  loginForm.controls['username']?.hasError('email')" class="text-danger mt-1">Username should be of type example&#64;gmail.com</p>
+        </div>
+        <div class="mb-6">
+            <label for="password" class="mb-2">Password</label>
+            <app-custom-input
+            name="password"
+            type="text"
+            placeholder="Enter your password"
+            [control]="getControl('password')"
+            ></app-custom-input>
+              <p *ngIf=" loginForm.controls['password'].touched && loginForm.controls['password']?.hasError('required')" class="text-danger mt-1">Password is required</p>
+
+            <p *ngIf="  loginForm.controls['password'].touched &&  loginForm.controls['password']?.hasError('minlength')" class="text-danger mt-1">Password must have a minLength of 8 characters :)</p>
+        </div>
+         <app-custom-button
+         extraStyles="mb-6"
+         [type]="'submit'"
+         [disabled]="!loginForm.valid || submitting"
+         btnText="LogIn"
+         [loading]="submitting"
+         ></app-custom-button>
+
+         <div class="flex justify-between">
+             <p class="text-center mt-2 text-tertiary">
+        Don’t have an account?
+        <a class="text-primary hover:cursor-pointer">Sign Up</a>
+      </p>
+       <a class="underline hover:text-primary mt-2" role="button" (click)="goToForgotPassword()">Forgot password?</a>
+         </div>
+    </form>
+  </div>
+</div>

@@ -1,0 +1,18 @@
+<div class="w-[100%] h-full flex justify-center">
+    <div class="flex py-10 w-[90%] items-center h-full fadeIn">
+        <div class="w-[60%] flex items-center">
+                 <img src="img/chain-break.png" alt="break-icon" class="object-contain w-[420px] mx-auto" />
+        </div>
+        <div class="flex flex-col h-[100%] w-[40%] justify-center">
+              <h3 class="text-[48px] text-center font-bold font-ubuntu">Oops!</h3>
+                <p class="text-base mt-2 text-center text-tertiary">
+                    Something seems to have gone wrong.
+                </p>
+             <app-custom-button
+              extraStyles=" mt-10 w-full bg-primary p-3 rounded-3xl text-white"
+              btnText="Back to Home"
+              (btnClicked)="backToLogin()"
+            ></app-custom-button>
+        </div>
+    </div>
+</div>

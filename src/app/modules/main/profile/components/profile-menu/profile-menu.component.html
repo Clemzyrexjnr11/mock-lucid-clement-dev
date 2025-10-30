@@ -1,0 +1,19 @@
+<ng-container *ngFor="let item of meunItems">
+  <a>
+    <div
+      class="bg-white rounded-[20px] flex justify-between items-center cursor-pointer mb-4 px-5 py-6 border border-[#f2f1f1] hover:border-warn"
+      (click)="item.callbackfn()"
+    >
+      <div class="flex gap-4 items-center">
+        <mat-icon [svgIcon]="item.icon"></mat-icon>
+        <p>{{ item.name }}</p>
+      </div>
+      <div>
+        <mat-icon
+          style="height: 15px; width: 15px"
+          svgIcon="chevron-right"
+        ></mat-icon>
+      </div>
+    </div>
+  </a>
+</ng-container>

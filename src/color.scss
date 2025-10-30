@@ -1,0 +1,46 @@
+:root {
+  --primary: #5026fb;
+  --accent: #d7dafc;
+  --secondary: #eceeff;
+  --primary-shade: 80, 38, 251;
+  --dark: #1c1c28;
+  --grey: #55556b;
+  --warn: #ffa726;
+  --danger: #ff5252;
+  --success: #4caf50;
+  --tertiary: #718096;
+
+  //theme colors
+  --default: #5026fb;
+  --green: #56b57e;
+  --black: #1a202c;
+  --gradient: #160079;
+}
+
+.theme-bank-black {
+  --primary: #242321;
+  --accent: #fbab61;
+  --secondary: #dadada;
+  --primary-shade: 36, 35, 33;
+}
+
+.theme-bank-green {
+  --primary: #56b57e;
+  --accent: #0fff73;
+  --secondary: #f0fef6;
+  --primary-shade: 86, 181, 126;
+}
+
+.theme-bank-gradient {
+  --primary: #160079;
+  --accent: #fb840e38;
+  --secondary: #56b57e;
+  --primary-shade: 228, 128, 34;
+}
+
+.theme-bank-default {
+  --primary: #5026fb;
+  --accent: #d7dafc;
+  --secondary: #eceeff;
+  --primary-shade: 80, 38, 251;
+}

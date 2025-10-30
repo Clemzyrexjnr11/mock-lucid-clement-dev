@@ -1,0 +1,42 @@
+<mat-toolbar>
+    <mat-toolbar-row>
+         <div class="flex items-center">
+                <button *ngIf="mode == 'over'" class="mx-4" (click)="sideNavToggle()">
+                <mat-icon *ngIf="opened">close</mat-icon>
+                <mat-icon *ngIf="!opened">menu</mat-icon>
+                </button>
+            </div>
+            <h3 class="!font-bold !text-2xl">{{pageTitle}}</h3>
+
+            <div class="flex items-center gap-4 ml-auto relative">
+             <app-custom-search-input
+             [searchPlaceholder]="'Search here...'"
+             extraStyles="!border-[#E2E8F0]"
+             (emitSearchValue)="onSearch($event)"
+             ></app-custom-search-input>
+              <ng-container *ngIf="searchResults">
+                <div class=" h-fit w-[300px] flex flex-col items-center bg-white absolute top-12 overflow-y-scroll">
+                  <ul class="list-none cursor-pointer w-[100%]" *ngFor="let result of searchResults" >
+                    <li class="mb-3 hover:bg-secondary p-2 w-full" (click)="navigateTo(result.path)"> {{result.label}}</li>
+                  </ul>
+                  
+                </div>
+              </ng-container>
+            <div class="flex itmes-center ml-5 gap-2">
+            <ngx-avatars
+            [name]="userName"
+            size="40"
+            [round]="true"
+            bgColor="#160079"
+            fgColor="#FEF3F2"
+          >
+          </ngx-avatars>
+          <span class="mt-2">Hello, {{userFirstName}}</span>
+          </div> 
+            <button class="flex gap-3 ml-4" (click)="onClickLogout()" >
+            <p class="font-bold">Logout</p>
+            <mat-icon svgIcon="logout"></mat-icon>
+            </button>
+            </div>
+    </mat-toolbar-row>
+</mat-toolbar>
