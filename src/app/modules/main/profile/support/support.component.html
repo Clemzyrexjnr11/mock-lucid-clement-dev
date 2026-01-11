@@ -1,3 +1,47 @@
 <section class="container h-full w-full">
-<app-custom-empty-state [obj]="emptyStateObj" ></app-custom-empty-state>
+    <div class="mb-[50px]">
+     <h2 class="text-center font-primary mt-[30px] mb-2 text-black font-bold text-3xl tracking-wide"> Contact our friendly support team </h2>
+
+    <p class="text-center text-ubuntu">Let us know how we can help you.</p>
+    </div>
+
+    <div class="grid-container grid grid-cols-3">
+        <div class="h-[250px] w-[250px] rounded-lg bg-white border border-gray p-4">
+            <div class="flex flex-col">
+               <div class="icon_holder flex items-center justify-center mb-[40px] h-[30px] w-[30px] rounded-lg border border-gray">
+                <mat-icon svgIcon="message"></mat-icon>
+               </div>
+               <span class="text-ubuntu font-[800] text-black mb-4">Chat to Support </span>
+               <p class="text-ubuntu mb-[60px]">We are here to help</p>
+               <a href="#" class="underline">mocklinkchat.com</a>
+            </div>
+        </div>
+        <div class="h-[250px] w-[250px] rounded-lg bg-white border border-gray p-4">
+              <div class="flex flex-col">
+               <div class="icon_holder flex items-center justify-center mb-[40px] h-[30px] w-[30px] rounded-lg border border-gray">
+                <mat-icon svgIcon="location"></mat-icon>
+               </div>
+               <span class="text-ubuntu font-[800] text-black mb-4">Visit Us</span>
+               <p class="text-ubuntu mb-[60px]">Visit our office HQ</p>
+               <a href="#" class="underline">mocklinklocate.com</a>
+                
+            </div>
+        </div>
+        <div class="h-[250px] w-[250px] rounded-lg bg-white border border-gray p-4">
+              <div class="flex flex-col">
+               <div class="icon_holder flex items-center justify-center mb-[40px] h-[30px] w-[30px] rounded-lg border border-gray">
+                <mat-icon svgIcon="calling"></mat-icon>
+               </div>
+               <span class="text-ubuntu font-[800] text-black mb-4">Call Us</span>
+                 <p class="text-ubuntu mb-[60px]">Mon-Fri from 8am to 5pm</p>
+               <a href="#" class="underline">+234 904-640-9457</a>
+                 
+            </div>
+        </div>
+    </div>
+
+    <!-- This component below is just a fallback for an emptysupprtInformation state  -->
+
+<!-- <app-custom-empty-state [obj]="emptyStateObj" ></app-custom-empty-state> -->
+
 </section>
